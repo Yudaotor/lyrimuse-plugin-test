@@ -2,7 +2,7 @@
 {
   "id": "me.yudaotor.lyrimuse.example.lrclib",
   "name": "LRCLIB (example)",
-  "version": "1.2.1",
+  "version": "1.2.2",
   "apiVersion": "0.1",
   "author": "Lyrimuse",
   "description": "Synced and plain lyrics from LRCLIB, a free and open lyrics database",
