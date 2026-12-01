@@ -2,7 +2,7 @@
 {
   "id": "me.yudaotor.lyrimuse.example.lrclib",
   "name": "LRCLIB (example)",
-  "version": "1.2.0",
+  "version": "1.2.1",
   "apiVersion": "0.1",
   "author": "Lyrimuse",
   "description": "Synced and plain lyrics from LRCLIB, a free and open lyrics database",
@@ -147,4 +147,4 @@ module.exports = {
     },
   },
 };
-// @lyrimuse-signature ed25519:JdujfPYfiVlSnXhAGcNXoQR6NZIGFjZRuq2cO8yeRMSrhKKfp+TW/I/bIG03rD83YKxk+qe8nItzY+M5L7aCAg==
+// @lyrimuse-signature ed25519:15AkYMDEkpYOfnIF6hqqDuPYIaZepWIMt83LE8ENVDdaaTCmgaYidUd2jbqphG32Z6d553qA9kRJxlQo2UKjCQ==
